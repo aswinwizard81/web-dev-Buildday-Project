@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Soundboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+
+        </style>
+</head>
+<body>
+
+    <h1>Simple Soundboard</h1>
+
+   <div style="margin-bottom: 25px; display: flex; align-items: center; background: rgba(255,255,255,0.05); padding: 10px 20px; border-radius: 30px;">
+    <label style="margin: 0; margin-right: 10px;">Volume:</label>
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.5">
+    <button id="btn-mute" style="padding: 8px 15px; margin-left: 15px; border-radius: 20px; border: 2px solid #3498db; background: transparent; color: #3498db;">
+        🔇 Mute
+    </button>
+</div>
+
+
+    <div class="board">
+    <button id="btn-dog">🐶 Dog</button>
+    <button id="btn-clap">👏 Clap</button>
+    
+    <button id="btn-pop">🎈 Pop</button>
+    <button id="btn-laugh">😂 Laugh</button>
+    
+    <button id="btn-bell">🔔 Bell</button>
+    <button id="btn-boing">🌀 Boing</button>
+</div>
+    </div>
+
+</body>
+</html>
